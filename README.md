@@ -45,7 +45,7 @@ Voor marges en paddings zijn vaste spacing-waarden gedefinieerd. Deze waarden zi
 
 ## Auteurs
 
-Deze styleguide is opgested door:
+Deze styleguide is opgesteld door:
 
 - Rayhana
 - Loïs
